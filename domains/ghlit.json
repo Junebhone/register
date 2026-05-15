@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "Junebhone",
+    "email": "bhonekyawsihein@gmail.com"
+  },
+  "records": {
+    "MX": [
+      { "target": "inbound-smtp.us-east-1.amazonaws.com", "priority": 10 }
+    ]
+  }
+}
